@@ -1,0 +1,8 @@
+{
+  "id": "algo-e2e",
+  "name": "Algorithm References E2E",
+  "transport": "tcp",
+  "algorithms": ["sha1", "rsa-2048", "tls1.3"],
+  "steps": [{"expect": {"prefix": "OK", "max_bytes": 64}}],
+  "extract": [{"name": "reply", "kind": "text", "max_bytes": 8}]
+}

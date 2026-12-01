@@ -1,0 +1,8 @@
+{
+  "id": "tlv-e2e",
+  "name": "TLV E2E",
+  "transport": "tcp",
+  "steps": [{"send": {"text": "AB"}, "expect": {"prefix": "\u0001", "max_bytes": 64}}],
+  "fields": [{"name": "tag", "offset": 0, "length": 1, "kind": "hex"}],
+  "tlv": {"tag_bytes": 1, "length_bytes": 2, "endian": "big"}
+}

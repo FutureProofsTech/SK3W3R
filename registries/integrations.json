@@ -1,0 +1,25 @@
+{
+  "id": "integrations",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "rows": [
+    {"id":"cyclonedx-import","name":"CycloneDX import","status":"tested","note":"1.6/1.7 CBOM/SBOM components"},
+    {"id":"spdx-import","name":"SPDX import","status":"tested","note":"SPDX 2.3 JSON/tag-value import and merged tag-value export"},
+    {"id":"sarif-import","name":"SARIF import","status":"tested","note":"SARIF 2.1.0 import/export round-trip"},
+    {"id":"pcap-import","name":"PCAP import","status":"tested","note":"pcap/pcapng IP evidence"},
+    {"id":"csv-import","name":"CSV import","status":"tested","note":"bounded CSV scan-summary import/export round-trip"},
+    {"id":"json-import","name":"Generic JSON import","status":"tested","note":"findings/results/components/issue arrays"},
+    {"id":"trivy-import","name":"Trivy import","status":"tested","note":"vulnerabilities, misconfigurations, secrets, licenses"},
+    {"id":"nessus-import","name":"Nessus import","status":"tested","note":"Nessus XML ReportItem normalization"},
+    {"id":"qualys-import","name":"Qualys import","status":"tested","note":"Qualys VM JSON vulnerabilityList normalization"},
+    {"id":"cbom-merge","name":"CBOM/SBOM merge","status":"tested","note":"deterministic duplicate removal and provenance"},
+    {"id":"cyclonedx-export","name":"CycloneDX export","status":"tested","note":"1.6/1.7 CBOM and merged-BOM export"},
+    {"id":"siem-export","name":"SIEM/SOAR JSON","status":"tested","note":"sk3w3r.siem.v1 live-scan events"},
+    {"id":"sarif-export","name":"SARIF export","status":"tested","note":"SARIF 2.1.0 findings"},
+    {"id":"webhook","name":"Webhook","status":"tested","note":"live-scan POST with SSRF policy, deadline, bounded retries/backoff"},
+    {"id":"syslog","name":"Syslog","status":"tested","note":"RFC 5424 UDP per-target events"},
+    {"id":"api","name":"Local API","status":"tested","note":"bearer auth, body caps, rate limit, bounded job queue, offline analysis endpoints"},
+    {"id":"shards","name":"Shard manifests","status":"missing","note":"no sharding/merge"},
+    {"id":"signed-bundles","name":"Signed evidence bundles","status":"tested","note":"SHA-256 manifest and optional CMS signature"}
+  ]
+}

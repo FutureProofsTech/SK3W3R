@@ -1,0 +1,16 @@
+{
+  "id": "hostile",
+  "transport": "tcp",
+  "framing": {"type": "length-prefix", "length_bytes": 3},
+  "steps": [
+    {"send": {"text": "a"}},
+    {"send": {"text": "b"}},
+    {"send": {"text": "c"}},
+    {"send": {"text": "d"}},
+    {"send": {"text": "e"}},
+    {"send": {"text": "f"}},
+    {"send": {"text": "g"}},
+    {"send": {"text": "h"}},
+    {"send": {"text": "i"}}
+  ]
+}

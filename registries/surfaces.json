@@ -1,0 +1,19 @@
+{
+  "id": "surfaces",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "rows": [
+    {"id":"live-network","name":"Live network","coverage":"TCP, UDP, proxies, IPv4/IPv6","status":"tested","note":"core TLS, DTLS, QUIC, SSH, DNS, IKE paths"},
+    {"id":"live-host","name":"Live host","coverage":"filesystem, configs, trust stores, keystores, manifests","status":"partial","note":"certificate, JKS, PKCS#8, PEM, TPM, host-key, NSS cert9/key4, host TLS-policy, manifest, and OS trust-store audit; Windows/macOS export directories present"},
+    {"id":"offline-artifacts","name":"Offline artifacts","coverage":"certificates, keys, bundles, CSR, CRL, OCSP, OpenPGP, S/MIME, JOSE, COSE","status":"partial","note":"JWT, COSE, OpenPGP revocation/self-signature/direct+transitive introducer, CMS, and OCI attestation binding present"},
+    {"id":"supply-chain","name":"Software supply chain","coverage":"SBOM, CBOM, lockfiles, containers, IaC, code signing","status":"partial","note":"CBOM/SPDX/container/OCI layout/archive ZIP64+nested/source packs started; merge provenance/confidence present"},
+    {"id":"code-signing","name":"Code signing","coverage":"Authenticode, Apple, GPG, Sigstore, package signatures","status":"partial","note":"OpenPGP, Authenticode, Apple, RPM, APK, DEB, Sigstore, and detached package signatures"},
+    {"id":"cloud-iac","name":"Cloud/IaC","coverage":"Terraform, CloudFormation, Kubernetes, Helm, service configs","status":"partial","note":"TLS/cipher/verification line heuristics for AWS/GCP/Azure/K8s/Terraform/CloudFormation"},
+    {"id":"imported-evidence","name":"Imported evidence","coverage":"PCAP/pcapng, scan results, vendor exports, audit dumps","status":"partial","note":"PCAP, CycloneDX, SPDX JSON/tag-value, SARIF, CSV, DNSSEC keys; vendor formats incomplete; Trivy and Nessus adapters present"},
+    {"id":"hardware-exports","name":"Hardware exports","coverage":"HSM/TPM/smart-card certificates, keys, configs, logs","status":"partial","note":"TPM attestation/quote and HSM/smart-card text-export inventory"},
+    {"id":"non-ip","name":"Non-IP captures","coverage":"serial, CAN, BLE, Zigbee, NFC, proprietary bus","status":"partial","note":"CAN, serial, BLE, NFC, Zigbee, and generic non-IP text inventory"},
+    {"id":"risk-policy","name":"Risk and standards policy","coverage":"Mosca/PQC scoring, versioned standards mappings, policy evaluation","status":"partial","note":"NIST/CNSA/BSI/ANSSI/ENISA/PCI/ISO and vertical packs with evidence; asset graph, scan diff, CBOM/shard merge, redaction/retention, and stable IDs present"},
+    {"id":"languages","name":"Language ecosystems","coverage":"source and binary crypto API inventory","status":"partial","note":"source and config packs including PowerShell/HCL/YAML/XML/JSON/TOML; bounded constant propagation added; interprocedural flow pending"},
+    {"id":"declarative","name":"Declarative protocols","coverage":"bounded protocol descriptors","status":"partial","note":"PDL v0 TCP/UDP literal steps, TLS/STARTTLS, length-prefix framing, TLV/field maps, and embedded registry; bounded state transitions and hostile corpus present; certificate extraction and algorithm refs present"}
+  ]
+}

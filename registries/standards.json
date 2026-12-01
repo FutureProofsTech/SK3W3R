@@ -1,0 +1,15 @@
+{
+  "id": "standards",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "rows": [
+    {"id":"ietf","name":"IETF","coverage":"TLS, DTLS, QUIC, SSH, IKE, DNS, STARTTLS, X.509, OCSP, CRL, CT, JOSE, COSE, OpenPGP, S/MIME","status":"partial","note":"protocol mappings incomplete"},
+    {"id":"iana","name":"IANA","coverage":"TLS/SSH/DNS/IKE/PKIX/JOSE registries","status":"partial","note":"embedded tables are incomplete"},
+    {"id":"nist","name":"NIST","coverage":"FIPS 180-4/197/198-1/202/203/204/205, SP 800-38, 56, 57, 108, 131A, 52r2, CNSA 2.0","status":"partial","note":"crypto inventory yes; standards packs missing"},
+    {"id":"iso-iec","name":"ISO/IEC SC 27","coverage":"cryptographic algorithm and protocol inventory mappings","status":"missing","note":"no policy pack"},
+    {"id":"regional","name":"Regional guidance","coverage":"BSI TR-02102, ANSSI, ENISA","status":"missing","note":"no policy packs"},
+    {"id":"industry","name":"Industry baselines","coverage":"PCI DSS 4.0, sector and organization policy packs","status":"missing","note":"no policy packs"},
+    {"id":"output","name":"Output standards","coverage":"CycloneDX 1.6/1.7 CBOM, SARIF 2.1.0, JSON, HTML, CSV","status":"partial","note":"CBOM 1.7 output missing"},
+    {"id":"certification","name":"Certification claims","coverage":"FIPS 140-3 algorithm mapping only","status":"unsupported-by-standard","note":"not a certified module; no certification claim"}
+  ]
+}

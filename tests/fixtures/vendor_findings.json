@@ -1,0 +1,1 @@
+{"findings":[{"id":"CVE-1","title":"Weak TLS","severity":"high","target":"example.com","file":"a.c","line":7,"detail":"TLS 1.0"},{"ruleId":"R2","message":"Weak key","level":"warning","host":"example.net"}]}

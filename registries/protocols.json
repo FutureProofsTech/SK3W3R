@@ -1,0 +1,29 @@
+{
+  "id": "protocols",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "rows": [
+    {"id":"tls","name":"TLS/TCP","coverage":"TLS 1.0-1.3","status":"partial","capabilities":["D","I","H","C","V"],"note":"TLS 1.2/1.3 handshakes; legacy 1.0/1.1 inventory only"},
+    {"id":"dtls","name":"DTLS/UDP","coverage":"DTLS 1.2","status":"partial","capabilities":["D","I","H","C","V"],"note":"DTLS 1.3 missing"},
+    {"id":"quic","name":"QUIC/UDP","coverage":"QUIC v1/v2, HTTP/3, DoQ","status":"tested","capabilities":["D","I","H","C","V"],"note":"ECH HRR retry missing"},
+    {"id":"ssh","name":"SSH","coverage":"SSH-2.0 transport inventory","status":"partial","capabilities":["D","I","H","C","V"],"note":"stops after host-key verification"},
+    {"id":"ike","name":"IPsec/IKE","coverage":"IKEv1 SA inventory, IKEv2 SA_INIT/IKE_AUTH PSK","status":"partial","capabilities":["D","I","H","C","V"],"note":"certificate/EAP auth missing"},
+    {"id":"dns","name":"DNS","coverage":"DNS, DNSSEC, DoT, DoH, DoQ, DANE","status":"tested","capabilities":["D","I","H","C","V"],"note":"NTS missing"},
+    {"id":"starttls","name":"STARTTLS families","coverage":"SMTP, IMAP, POP3, FTP, PostgreSQL, LDAP, XMPP, IRC, NNTP, ManageSieve, MSSQL, MySQL, RDP, VNC","status":"tested","capabilities":["D","I","H","C","V"],"note":"per-protocol hostile server coverage incomplete"},
+    {"id":"tls-wrapped","name":"TLS-wrapped services","coverage":"HTTPS, SMTPS, IMAPS, POP3S, LDAPS, SIPS, MQTTS, AMQPS, KAFKAS, RDP, VNC","status":"partial","capabilities":["D","I","H","C","V"],"note":"service-specific protocol inventory incomplete"},
+    {"id":"web","name":"Web transports","coverage":"HTTP/1.1, HTTP/2, HTTP/3 ALPN and transport crypto","status":"tested","capabilities":["D","I","H","C","V"],"note":"HTTP application security out of scope"},
+    {"id":"authentication","name":"Authentication protocols","coverage":"Kerberos, RADIUS/EAP-TLS, TACACS+","status":"missing","capabilities":["D","I"],"note":"no adapters yet"},
+    {"id":"ot-iot","name":"Industrial/OT/IoT","coverage":"MQTT, CoAP, OPC UA, Modbus, DNP3, IEC 60870-5-104, BACnet/SC","status":"missing","capabilities":["D","I","H","C","V"],"note":"only generic TLS wrapping where applicable"},
+    {"id":"telecom","name":"Telecom/real-time","coverage":"SIP, Diameter, NETCONF, 5G SBA, NTS","status":"missing","capabilities":["D","I","H","C","V"],"note":"no protocol adapters yet"},
+    {"id":"messaging","name":"Messaging/streaming","coverage":"AMQP, Kafka, NATS, STOMP, MQTT","status":"partial","capabilities":["D","I","H","C","V"],"note":"implicit TLS aliases only for some"},
+    {"id":"storage","name":"Storage/file transfer","coverage":"SMB3, NFS, iSCSI, FTPS, SFTP/SCP, rsync","status":"missing","capabilities":["D","I","H","C","V"],"note":"only generic TLS/SSH paths where applicable"},
+    {"id":"healthcare","name":"Healthcare","coverage":"DICOM/TLS, HL7, FHIR","status":"missing","capabilities":["D","I","H","C","V"],"note":"no service adapters yet"},
+    {"id":"supply-chain","name":"Software supply chain","coverage":"SBOM/CBOM, manifests, containers, IaC, code signing","status":"partial","capabilities":["D","I","C","V"],"note":"CBOM/SPDX/CSV/archive ZIP64/source packs started"},
+    {"id":"hardware","name":"Hardware exports","coverage":"HSM, TPM public areas, smart card, secure element","status":"partial","capabilities":["I","C","V"],"note":"generic certificate/key imports only"},
+    {"id":"non-ip","name":"Non-IP captures","coverage":"CAN, serial, BLE, Zigbee, NFC, proprietary bus","status":"missing","capabilities":["I","C"],"note":"PCAP IP only"},
+    {"id":"artifacts","name":"Cryptographic artifacts","coverage":"X.509, PKCS#7/10/12, PEM/DER, JKS, SSH, OpenPGP, S/MIME, JOSE, COSE, WireGuard","status":"partial","capabilities":["I","C","V"],"note":"JWT, COSE, OpenPGP, and CMS verification present"},
+    {"id":"local-posture","name":"Local posture","coverage":"trust stores, keystores, TLS/SSH/proxy configs","status":"partial","capabilities":["I","C","V"],"note":"JKS/NSS and OS stores missing"},
+    {"id":"languages","name":"Language ecosystems","coverage":"source and binary crypto API inventory","status":"partial","capabilities":["I","C"],"note":"source heuristics for selected languages only"},
+    {"id":"extension","name":"Extension registry","coverage":"new protocols, surfaces, languages, artifacts","status":"partial","capabilities":["D","I","H","C","V"],"note":"PDL v0 TCP/UDP and import adapters exist"}
+  ]
+}

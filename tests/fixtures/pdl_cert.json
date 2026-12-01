@@ -1,0 +1,9 @@
+{
+  "id": "cert-e2e",
+  "name": "Certificate E2E",
+  "transport": "tcp",
+  "certificates": true,
+  "read_all": true,
+  "steps": [{"expect": {"prefix": "CERT", "max_bytes": 8192}}],
+  "extract": [{"name": "banner", "kind": "text", "max_bytes": 4}]
+}

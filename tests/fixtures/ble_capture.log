@@ -1,0 +1,4 @@
+> HCI Command: LE Set Scan Parameters (0x08|0x000b)
+< HCI Event: Command Complete (0x0e)
+> ACL Data RX: Handle 64
+bdaddr AA:BB:CC:DD:EE:FF

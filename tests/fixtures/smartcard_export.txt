@@ -1,0 +1,8 @@
+PKCS#15 Card:
+  Label: Demo Card
+  Manufacturer: Test
+Private RSA Key [auth-key]
+  Object Flags: [0x01]
+  ModLength: 1024
+X.509 Certificate [auth-cert]
+  Object Flags: [0x02]

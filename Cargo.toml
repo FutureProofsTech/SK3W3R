@@ -1,0 +1,78 @@
+[package]
+name = "sk3w3r"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Zero-dependency universal cryptographic posture, PQC, and CBOM platform"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/FutureProofsTech/SK3W3R"
+keywords = ["tls", "ssh", "cryptography", "cbom", "pqc"]
+categories = ["command-line-utilities", "cryptography", "network-programming"]
+publish = false
+
+[workspace]
+members = ["core"]
+resolver = "3"
+
+# No registry or git dependencies. The only allowed dependency is the local
+# path crate `sk3w3r-core`; it is not third-party and carries no supply-chain risk.
+[dependencies]
+sk3w3r-core = { path = "core" }
+
+[dev-dependencies]
+
+# The no_std core will be a local workspace crate, never a registry/git
+# dependency. The release binary still uses std for OS I/O.
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"
+missing_debug_implementations = "deny"
+
+[lints.rustdoc]
+broken_intra_doc_links = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+nursery = { level = "deny", priority = -1 }
+cargo = { level = "deny", priority = -1 }
+
+# Level 2 no_std isolation lints live in core/Cargo.toml.
+unwrap_used = "deny"
+expect_used = "deny"
+indexing_slicing = "deny"
+panic = "deny"
+panic_in_result_fn = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+
+as_conversions = "deny"
+cast_lossless = "deny"
+cast_possible_truncation = "deny"
+cast_possible_wrap = "deny"
+cast_sign_loss = "deny"
+float_arithmetic = "deny"
+arithmetic_side_effects = "deny"
+
+missing_inline_in_public_items = "deny"
+exhaustive_structs = "deny"
+exhaustive_enums = "deny"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+incremental = false
+overflow-checks = true
+debug = false
+
+# Diagnostics build with the same optimization but symbols available.
+[profile.release-debug]
+inherits = "release"
+strip = false
+debug = true

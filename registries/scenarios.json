@@ -1,0 +1,29 @@
+{
+  "id": "scenarios",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "rows": [
+    {"id":"single-endpoint","name":"Single endpoint deep audit","status":"tested","note":"full TLS/SSH/DNS probes available"},
+    {"id":"perimeter","name":"Authorized perimeter inventory","status":"partial","note":"targets, ports, rate controls incomplete"},
+    {"id":"discovery","name":"Internal network discovery","status":"partial","note":"CIDR/port expansion exists; discovery fingerprints partial"},
+    {"id":"port-service","name":"Port/service discovery","status":"partial","note":"TCP connect/CIDR exists; UDP discovery incomplete"},
+    {"id":"ci","name":"CI/CD policy gate","status":"partial","note":"deterministic output/fail-on; baseline diff missing"},
+    {"id":"serve","name":"Long-running integration","status":"missing","note":"no serve/daemon mode"},
+    {"id":"offline-audit","name":"Offline artifact audit","status":"tested","note":"certificate/artifact/import modes"},
+    {"id":"air-gapped","name":"Air-gapped operation","status":"partial","note":"no hidden calls; embedded registries/policy incomplete"},
+    {"id":"proxied","name":"Proxied egress","status":"tested","note":"HTTP CONNECT/SOCKS5 for probes and artifacts"},
+    {"id":"authenticated","name":"Authenticated endpoints","status":"partial","note":"custom anchors; mTLS client auth missing"},
+    {"id":"custom-dns","name":"Custom DNS","status":"partial","note":"DANE/ECH resolver; general target resolver gap"},
+    {"id":"large-scale","name":"Large-scale scan","status":"missing","note":"no sharding/checkpoint/resume"},
+    {"id":"drift","name":"Drift detection","status":"partial","note":"CBOM diff only; scan diff missing"},
+    {"id":"merge","name":"Multi-run merge","status":"missing","note":"no shard/result merge"},
+    {"id":"low-privilege","name":"Low privilege","status":"tested","note":"no raw sockets/root requirement"},
+    {"id":"cross-platform","name":"Cross-platform","status":"partial","note":"Linux developed; CI/package targets missing"},
+    {"id":"verticals","name":"Industry verticals","status":"missing","note":"no vertical policy packs/adapters"},
+    {"id":"deployment","name":"Deployment forms","status":"partial","note":"CLI binary; container/package/daemon/embedded missing"},
+    {"id":"imports","name":"Evidence imports","status":"partial","note":"PCAP/CBOM/SPDX/SARIF/CSV; vendor JSON formats missing"},
+    {"id":"integrations","name":"Integration surfaces","status":"missing","note":"no webhook/syslog/API"},
+    {"id":"polite","name":"Polite scanning","status":"partial","note":"concurrency/timeouts; rate/backoff controls missing"},
+    {"id":"deterministic","name":"Deterministic reporting","status":"partial","note":"stable loops; formal serial/ID contract missing"}
+  ]
+}

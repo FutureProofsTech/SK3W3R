@@ -1,0 +1,1 @@
+{"AWSTemplateFormatVersion":"2010-09-09","Resources":{"Listener":{"Properties":{"SslPolicy":"ELBSecurityPolicy-2015-05"}}}}

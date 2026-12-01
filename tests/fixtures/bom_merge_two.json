@@ -1,0 +1,3 @@
+{"bomFormat":"CycloneDX","specVersion":"1.7","components":[
+ {"type":"library","bom-ref":"crypto:one","name":"one"},
+ {"type":"library","bom-ref":"crypto:three","name":"three"}]}

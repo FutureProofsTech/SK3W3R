@@ -1,0 +1,7 @@
+{"vulnerabilityList":[
+  {"host":"web1.example","ip":"192.0.2.20","vulnList":[
+    {"qid":"38601","title":"SSL weak cipher","severity":"4","port":"443","protocol":"TCP","diagnosis":"RC4 enabled"},
+    {"qid":"86002","title":"TLS 1.0","severity":"3","port":"443","protocol":"TCP"},
+    {"qid":"38739","title":"Certificate expired","severity":"5","port":"443","protocol":"TCP"}
+  ]}
+]}

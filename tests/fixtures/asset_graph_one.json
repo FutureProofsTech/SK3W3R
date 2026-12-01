@@ -1,0 +1,1 @@
+{"schema":"sk3w3r.asset-graph.v1","generated_by":"sk3w3r","version":"0.1.0","nodes":[{"id":"endpoint:a","kind":"endpoint","label":"a.example:443","attributes":[{"name":"host","value":"a.example"}]},{"id":"session:b","kind":"session","label":"tls a.example:443","attributes":[]}],"edges":[{"from":"endpoint:a","to":"session:b","relation":"observes"}]}

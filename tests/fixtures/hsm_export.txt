@@ -1,0 +1,10 @@
+Available slots:
+Slot 0 (0x0): SoftHSM slot ID 0x1
+  token label        : demo-token
+  token manufacturer : SoftHSM project
+Private Key Object; RSA 2048 bits
+  label:      signing-key
+Public Key Object; RSA 2048 bits
+  label:      signing-pub
+Certificate Object; type = X.509 cert
+  label:      signing-cert

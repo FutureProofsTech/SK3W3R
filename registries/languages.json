@@ -1,0 +1,22 @@
+{
+  "id": "languages",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "rows": [
+    {"id":"c-cpp","name":"C / C++","coverage":"source crypto API heuristics","status":"partial","note":"OpenSSL/EVP patterns; no binary inventory"},
+    {"id":"rust","name":"Rust","coverage":"source crypto API heuristics","status":"partial","note":"crate-specific API coverage incomplete"},
+    {"id":"go","name":"Go","coverage":"source crypto API heuristics","status":"partial","note":"stdlib and third-party coverage incomplete"},
+    {"id":"zig","name":"Zig","coverage":"source crypto API heuristics","status":"implemented","note":"std.crypto patterns"},
+    {"id":"ada","name":"Ada","coverage":"source crypto API heuristics","status":"implemented","note":"GNATcrypto patterns"},
+    {"id":"fortran","name":"Fortran","coverage":"source crypto API heuristics","status":"implemented","note":"OpenSSL patterns"},
+    {"id":"cobol","name":"COBOL","coverage":"source crypto API heuristics","status":"implemented","note":"generic crypto patterns"},
+    {"id":"jvm","name":"Java / Kotlin / Scala / Groovy / Clojure","coverage":"source crypto API heuristics","status":"partial","note":"Java pack started"},
+    {"id":"dotnet","name":"C# / F# / VB.NET","coverage":"source crypto API heuristics","status":"partial","note":"C# detection only"},
+    {"id":"dynamic","name":"Python / Ruby / PHP / Perl / Lua / JS / TS","coverage":"source crypto API heuristics","status":"implemented","note":"language-specific TLS/crypto patterns added"},
+    {"id":"functional","name":"Haskell / OCaml / Elixir / Erlang / Scheme","coverage":"source crypto API heuristics","status":"implemented","note":"functional language packs added"},
+    {"id":"mobile","name":"Swift / Objective-C / Dart / Kotlin","coverage":"source crypto API heuristics","status":"implemented","note":"Objective-C, Dart, Swift, Kotlin patterns added"},
+    {"id":"automation","name":"Shell / PowerShell / SQL / HCL / YAML / XML / JSON / TOML","coverage":"configuration and source heuristics","status":"implemented","note":"shell, PowerShell, SQL, HCL, YAML, XML, JSON, and TOML patterns"},
+    {"id":"binary-packages","name":"ELF / PE / Mach-O / JAR / NuGet / npm / wheels / binaries","coverage":"binary and package crypto inventory","status":"implemented","note":"ELF/PE/Mach-O and package archive inventory"},
+    {"id":"extension","name":"New languages and package formats","coverage":"language registry extension process","status":"partial","note":"process documented; tooling pending"}
+  ]
+}

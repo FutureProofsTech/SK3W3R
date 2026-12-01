@@ -1,0 +1,1 @@
+{"architecture":"amd64","os":"linux","config":{"Env":["PATH=/usr/bin"],"Labels":{"crypto":"openssl"}},"rootfs":{"type":"layers","diff_ids":["sha256:ad6e45d52e6d13371ce8f90c5f05d449d3f35b72ea95623e5409f4c2bf46a2f7"]}}

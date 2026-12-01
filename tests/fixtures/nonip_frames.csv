@@ -1,0 +1,4 @@
+timestamp,bus,id,direction,data,flags
+1.0,vcan0,123,RX,DE AD BE EF,std
+2.0,vcan0,456,TX,,std
+3.0,lin0,7A,RX,112233,ext

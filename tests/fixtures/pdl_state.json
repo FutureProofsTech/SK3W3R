@@ -1,0 +1,13 @@
+{
+  "id": "state-e2e",
+  "name": "State E2E",
+  "initial_state": "start",
+  "max_transitions": 4,
+  "steps": [
+    {"state": "start", "send": {"text": "A"}, "expect": {"prefix": "OK"},
+     "on_match": "next", "on_mismatch": "fallback"},
+    {"state": "next", "send": {"text": "B"}, "expect": {"contains": "DONE"}},
+    {"state": "fallback", "send": {"text": "C"}, "expect": {"prefix": "FAIL"}}
+  ],
+  "extract": [{"name": "reply", "kind": "text", "max_bytes": 16}]
+}

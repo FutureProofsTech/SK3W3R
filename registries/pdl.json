@@ -1,0 +1,82 @@
+{
+  "id": "pdl",
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "descriptors": [
+    {
+      "id": "smtp-banner",
+      "name": "SMTP banner",
+      "description": "Read the SMTP greeting banner.",
+      "default_port": 25,
+      "descriptor": {
+        "id": "smtp-banner",
+        "name": "SMTP banner",
+        "transport": "tcp",
+        "default_port": 25,
+        "steps": [{"expect": {"prefix": "220", "max_bytes": 4096}}],
+        "extract": [{"name": "banner", "kind": "text", "max_bytes": 256}],
+        "findings": [{"code": "smtp_banner", "title": "SMTP banner observed", "severity": "info", "detail": "a 220 greeting was received", "when": {"prefix": "220"}}]
+      }
+    },
+    {
+      "id": "ftp-banner",
+      "name": "FTP banner",
+      "description": "Read the FTP greeting banner.",
+      "default_port": 21,
+      "descriptor": {
+        "id": "ftp-banner",
+        "name": "FTP banner",
+        "transport": "tcp",
+        "default_port": 21,
+        "steps": [{"expect": {"prefix": "220", "max_bytes": 4096}}],
+        "extract": [{"name": "banner", "kind": "text", "max_bytes": 256}],
+        "findings": [{"code": "ftp_banner", "title": "FTP banner observed", "severity": "info", "detail": "a 220 greeting was received", "when": {"prefix": "220"}}]
+      }
+    },
+    {
+      "id": "ssh-banner",
+      "name": "SSH banner",
+      "description": "Read the SSH identification string.",
+      "default_port": 22,
+      "descriptor": {
+        "id": "ssh-banner",
+        "name": "SSH banner",
+        "transport": "tcp",
+        "default_port": 22,
+        "steps": [{"expect": {"prefix": "SSH-", "max_bytes": 4096}}],
+        "extract": [{"name": "banner", "kind": "text", "max_bytes": 256}],
+        "findings": [{"code": "ssh_banner", "title": "SSH banner observed", "severity": "info", "detail": "an SSH- identification string was received", "when": {"prefix": "SSH-"}}]
+      }
+    },
+    {
+      "id": "redis-ping",
+      "name": "Redis PING",
+      "description": "Send PING and expect +PONG.",
+      "default_port": 6379,
+      "descriptor": {
+        "id": "redis-ping",
+        "name": "Redis PING",
+        "transport": "tcp",
+        "default_port": 6379,
+        "steps": [{"send": {"text": "PING\r\n"}, "expect": {"prefix": "+PONG", "max_bytes": 128}}],
+        "extract": [{"name": "reply", "kind": "text", "max_bytes": 64}],
+        "findings": [{"code": "redis_pong", "title": "Redis PONG observed", "severity": "info", "detail": "+PONG was returned", "when": {"prefix": "+PONG"}}]
+      }
+    },
+    {
+      "id": "memcached-version",
+      "name": "Memcached version",
+      "description": "Send version and expect a VERSION reply.",
+      "default_port": 11211,
+      "descriptor": {
+        "id": "memcached-version",
+        "name": "Memcached version",
+        "transport": "tcp",
+        "default_port": 11211,
+        "steps": [{"send": {"text": "version\r\n"}, "expect": {"prefix": "VERSION", "max_bytes": 256}}],
+        "extract": [{"name": "version", "kind": "text", "max_bytes": 128}],
+        "findings": [{"code": "memcached_version", "title": "Memcached version observed", "severity": "info", "detail": "a VERSION reply was returned", "when": {"prefix": "VERSION"}}]
+      }
+    }
+  ]
+}

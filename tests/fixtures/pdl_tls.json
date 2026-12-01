@@ -1,0 +1,11 @@
+{
+  "id": "tls-e2e",
+  "name": "TLS E2E",
+  "transport": "tcp",
+  "tls": true,
+  "steps": [
+    {"send": {"text": "GET / HTTP/1.0\r\n\r\n"},
+     "expect": {"prefix": "HTTP/1.0", "max_bytes": 4096}}
+  ],
+  "extract": [{"name": "status", "kind": "text", "max_bytes": 32}]
+}
