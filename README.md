@@ -6,9 +6,9 @@ SK3W3R is a Rust security scanner for live and offline cryptographic evidence.
 It probes endpoints, inventories keys and certificates, validates PKIX and
 policy, and produces actionable findings and machine-readable reports.
 
-> **Status:** pre-1.0, not feature-complete.
+> **Status:** v0.9 release candidate — core engine and 1,000+ tests complete; actively seeking grant funding / industry sponsorship to finalize P0–P4 production hardening and enterprise protocol adapters see
 > [`GAPS.md`](GAPS.md) is the remaining-work register.
-> I don't have time and nerves to finish this project, is a solid foundation if someone wants to finish it let's do it. 
+
 
 ## Highlights
 
